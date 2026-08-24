@@ -24,7 +24,7 @@
 🧠 ABOUT ME
 
 🚀 Passionate Software Engineer focused on building scalable, production-grade systems.
-💡 Strong interest in AI/ML, Backend Engineering, and Full Stack Development.
+💡 Strong interest in Full Stack Development.
 ⚙️ I design systems with a product-first mindset, ensuring performance, scalability, and security.
 📦 Experienced in building APIs, handling databases, and deploying applications.
 
@@ -52,11 +52,6 @@
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
 </p>☁️ DevOps & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,render" />
-</p>---
-
-🤖 AI / ML EXPERTISE
 
 Domain| Proficiency| Details
 Machine Learning| Intermediate| Model building, training, evaluation
